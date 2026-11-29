@@ -1458,5 +1458,17 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2184/B",
     "sent_at": "2026-11-28T10:40:15.431353+00:00"
+  },
+  {
+    "key": "2188B",
+    "contestId": 2188,
+    "index": "B",
+    "name": "Seats",
+    "rating": 1000,
+    "tags": [
+      "greedy"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2188/B",
+    "sent_at": "2026-11-29T10:43:40.299597+00:00"
   }
 ]
