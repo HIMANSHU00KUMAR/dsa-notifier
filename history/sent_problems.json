@@ -1470,5 +1470,19 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2188/B",
     "sent_at": "2026-11-29T10:43:40.299597+00:00"
+  },
+  {
+    "key": "2193D",
+    "contestId": 2193,
+    "index": "D",
+    "name": "Monster Game",
+    "rating": 1100,
+    "tags": [
+      "binary search",
+      "sortings",
+      "two pointers"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2193/D",
+    "sent_at": "2026-11-30T11:57:42.205938+00:00"
   }
 ]
