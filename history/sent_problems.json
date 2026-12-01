@@ -1484,5 +1484,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2193/D",
     "sent_at": "2026-11-30T11:57:42.205938+00:00"
+  },
+  {
+    "key": "2267A",
+    "contestId": 2267,
+    "index": "A",
+    "name": "Turn Into a Palindrome",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "strings"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2267/A",
+    "sent_at": "2026-12-01T19:38:23.838895+00:00"
   }
 ]
