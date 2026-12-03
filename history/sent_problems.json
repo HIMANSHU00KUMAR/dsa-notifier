@@ -1497,5 +1497,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2267/A",
     "sent_at": "2026-12-01T19:38:23.838895+00:00"
+  },
+  {
+    "key": "2194A",
+    "contestId": 2194,
+    "index": "A",
+    "name": "Lawn Mower",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "math"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2194/A",
+    "sent_at": "2026-12-03T00:45:41.714026+00:00"
   }
 ]
