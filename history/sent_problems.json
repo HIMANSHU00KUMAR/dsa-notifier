@@ -1510,5 +1510,19 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2194/A",
     "sent_at": "2026-12-03T00:45:41.714026+00:00"
+  },
+  {
+    "key": "2200C",
+    "contestId": 2200,
+    "index": "C",
+    "name": "Specialty String",
+    "rating": 900,
+    "tags": [
+      "brute force",
+      "greedy",
+      "strings"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2200/C",
+    "sent_at": "2026-12-04T03:23:00.773604+00:00"
   }
 ]
