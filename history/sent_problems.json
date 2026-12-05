@@ -1524,5 +1524,19 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2200/C",
     "sent_at": "2026-12-04T03:23:00.773604+00:00"
+  },
+  {
+    "key": "2241D",
+    "contestId": 2241,
+    "index": "D",
+    "name": "An Alternative Way",
+    "rating": 1100,
+    "tags": [
+      "dp",
+      "greedy",
+      "math"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2241/D",
+    "sent_at": "2026-12-05T10:57:41.662179+00:00"
   }
 ]
