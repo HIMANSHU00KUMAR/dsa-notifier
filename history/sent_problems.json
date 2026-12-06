@@ -1538,5 +1538,17 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2241/D",
     "sent_at": "2026-12-05T10:57:41.662179+00:00"
+  },
+  {
+    "key": "2277A",
+    "contestId": 2277,
+    "index": "A",
+    "name": "Subset Selecting",
+    "rating": 800,
+    "tags": [
+      "greedy"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2277/A",
+    "sent_at": "2026-12-06T10:38:24.949903+00:00"
   }
 ]
