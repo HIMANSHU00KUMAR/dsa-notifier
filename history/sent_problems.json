@@ -1550,5 +1550,17 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2277/A",
     "sent_at": "2026-12-06T10:38:24.949903+00:00"
+  },
+  {
+    "key": "2260A",
+    "contestId": 2260,
+    "index": "A",
+    "name": "Monocarp's Contest",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2260/A",
+    "sent_at": "2026-12-07T11:49:55.426244+00:00"
   }
 ]
