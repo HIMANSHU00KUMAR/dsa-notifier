@@ -1562,5 +1562,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2260/A",
     "sent_at": "2026-12-07T11:49:55.426244+00:00"
+  },
+  {
+    "key": "2204C",
+    "contestId": 2204,
+    "index": "C",
+    "name": "Spring",
+    "rating": 1000,
+    "tags": [
+      "math",
+      "number theory"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2204/C",
+    "sent_at": "2026-12-08T13:29:28.317739+00:00"
   }
 ]
