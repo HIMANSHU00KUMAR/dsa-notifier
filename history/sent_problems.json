@@ -1589,5 +1589,20 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2284/B",
     "sent_at": "2026-12-09T15:09:33.199223+00:00"
+  },
+  {
+    "key": "2197B",
+    "contestId": 2197,
+    "index": "B",
+    "name": "Array and Permutation",
+    "rating": 1100,
+    "tags": [
+      "implementation",
+      "schedules",
+      "sortings",
+      "two pointers"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2197/B",
+    "sent_at": "2026-12-10T17:01:24.885982+00:00"
   }
 ]
