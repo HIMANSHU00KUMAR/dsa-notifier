@@ -1604,5 +1604,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2197/B",
     "sent_at": "2026-12-10T17:01:24.885982+00:00"
+  },
+  {
+    "key": "2278B",
+    "contestId": 2278,
+    "index": "B",
+    "name": "Stakes and Shapes",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "greedy"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2278/B",
+    "sent_at": "2026-12-11T18:26:21.043890+00:00"
   }
 ]
