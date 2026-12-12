@@ -1617,5 +1617,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2278/B",
     "sent_at": "2026-12-11T18:26:21.043890+00:00"
+  },
+  {
+    "key": "2192A",
+    "contestId": 2192,
+    "index": "A",
+    "name": "String Rotation Game",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "strings"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2192/A",
+    "sent_at": "2026-12-12T17:04:39.724853+00:00"
   }
 ]
