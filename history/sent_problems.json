@@ -1630,5 +1630,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2192/A",
     "sent_at": "2026-12-12T17:04:39.724853+00:00"
+  },
+  {
+    "key": "2204A",
+    "contestId": 2204,
+    "index": "A",
+    "name": "Passing the Ball",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2204/A",
+    "sent_at": "2026-12-13T16:18:09.746310+00:00"
   }
 ]
