@@ -1643,5 +1643,19 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2204/A",
     "sent_at": "2026-12-13T16:18:09.746310+00:00"
+  },
+  {
+    "key": "2285B",
+    "contestId": 2285,
+    "index": "B",
+    "name": "Diverse String",
+    "rating": 1100,
+    "tags": [
+      "combinatorics",
+      "math",
+      "strings"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2285/B",
+    "sent_at": "2026-12-14T17:45:26.098047+00:00"
   }
 ]
