@@ -1657,5 +1657,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2285/B",
     "sent_at": "2026-12-14T17:45:26.098047+00:00"
+  },
+  {
+    "key": "2283B",
+    "contestId": 2283,
+    "index": "B",
+    "name": "Rhythmic String",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "number theory"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2283/B",
+    "sent_at": "2026-12-15T21:54:55.642058+00:00"
   }
 ]
