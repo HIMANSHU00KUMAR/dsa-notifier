@@ -1670,5 +1670,21 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2283/B",
     "sent_at": "2026-12-15T21:54:55.642058+00:00"
+  },
+  {
+    "key": "2274A",
+    "contestId": 2274,
+    "index": "A",
+    "name": "The Projections of Paco",
+    "rating": 800,
+    "tags": [
+      "dfs and similar",
+      "dp",
+      "hashing",
+      "implementation",
+      "math"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2274/A",
+    "sent_at": "2026-12-16T13:37:15.132659+00:00"
   }
 ]
