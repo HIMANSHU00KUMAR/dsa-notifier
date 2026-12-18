@@ -1699,5 +1699,17 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2271/A",
     "sent_at": "2026-12-17T08:39:51.969436+00:00"
+  },
+  {
+    "key": "2188A",
+    "contestId": 2188,
+    "index": "A",
+    "name": "Divisible Permutation",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2188/A",
+    "sent_at": "2026-12-18T08:32:54.320573+00:00"
   }
 ]
