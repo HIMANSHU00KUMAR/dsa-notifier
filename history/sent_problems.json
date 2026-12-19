@@ -1711,5 +1711,17 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2188/A",
     "sent_at": "2026-12-18T08:32:54.320573+00:00"
+  },
+  {
+    "key": "2209B",
+    "contestId": 2209,
+    "index": "B",
+    "name": "Array",
+    "rating": 900,
+    "tags": [
+      "greedy"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2209/B",
+    "sent_at": "2026-12-19T08:13:22.802083+00:00"
   }
 ]
