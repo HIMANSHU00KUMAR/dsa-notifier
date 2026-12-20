@@ -1723,5 +1723,17 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2209/B",
     "sent_at": "2026-12-19T08:13:22.802083+00:00"
+  },
+  {
+    "key": "2280B",
+    "contestId": 2280,
+    "index": "B",
+    "name": "Secret String Patterns",
+    "rating": 1000,
+    "tags": [
+      "interactive"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2280/B",
+    "sent_at": "2026-12-20T08:30:02.209412+00:00"
   }
 ]
