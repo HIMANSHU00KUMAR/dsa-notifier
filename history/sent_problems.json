@@ -1735,5 +1735,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2280/B",
     "sent_at": "2026-12-20T08:30:02.209412+00:00"
+  },
+  {
+    "key": "2237B",
+    "contestId": 2237,
+    "index": "B",
+    "name": "Annoying the Ghost",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "greedy"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2237/B",
+    "sent_at": "2026-12-21T09:18:00.976741+00:00"
   }
 ]
