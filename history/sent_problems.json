@@ -1748,5 +1748,19 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2237/B",
     "sent_at": "2026-12-21T09:18:00.976741+00:00"
+  },
+  {
+    "key": "2284A1",
+    "contestId": 2284,
+    "index": "A1",
+    "name": "15K4JR3B (Easy Version)",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "math",
+      "number theory"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2284/A1",
+    "sent_at": "2026-12-22T09:17:09.656104+00:00"
   }
 ]
