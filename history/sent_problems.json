@@ -1762,5 +1762,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2284/A1",
     "sent_at": "2026-12-22T09:17:09.656104+00:00"
+  },
+  {
+    "key": "2261C",
+    "contestId": 2261,
+    "index": "C",
+    "name": "I Know About a Million Things",
+    "rating": 1000,
+    "tags": [
+      "games",
+      "math"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2261/C",
+    "sent_at": "2026-12-23T08:56:06.064316+00:00"
   }
 ]
