@@ -1789,5 +1789,18 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2278/A",
     "sent_at": "2026-12-24T09:03:14.986395+00:00"
+  },
+  {
+    "key": "2180A",
+    "contestId": 2180,
+    "index": "A",
+    "name": "Carnival Wheel",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "number theory"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2180/A",
+    "sent_at": "2026-12-25T09:15:50.692249+00:00"
   }
 ]
