@@ -1802,5 +1802,19 @@
     ],
     "url": "https://codeforces.com/problemset/problem/2180/A",
     "sent_at": "2026-12-25T09:15:50.692249+00:00"
+  },
+  {
+    "key": "2189B",
+    "contestId": 2189,
+    "index": "B",
+    "name": "Проклятие лягушки",
+    "rating": 1200,
+    "tags": [
+      "constructive algorithms",
+      "greedy",
+      "math"
+    ],
+    "url": "https://codeforces.com/problemset/problem/2189/B",
+    "sent_at": "2026-12-26T08:51:28.869990+00:00"
   }
 ]
